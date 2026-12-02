@@ -8,16 +8,20 @@
 <meta property="og:title" content="Fernanda Bueno — Subscription Growth & Web Strategy">
 <meta property="og:description" content="Selected work, experience, and expertise in 0-to-1 growth strategy.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://fernandabueno-indol.vercel.app/">
-<meta property="og:image" content="headshot.jpg">
+<meta property="og:url" content="https://www.fernanda-bueno.com/">
+<meta property="og:image" content="https://www.fernanda-bueno.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fernanda Bueno">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.fernanda-bueno.com/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
 
 <!-- Load the hero photo first: it is the main content Google measures on phones (LCP). -->
 <link rel="preload" as="image" href="headshot.jpeg" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&display=swap" rel="stylesheet">
+<!-- Fraunces is self-hosted (fonts/) so no Google Fonts request blocks the first screen. -->
+<link rel="preload" href="fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -29,8 +33,8 @@
 <header class="site-nav">
   <div class="nav-inner">
     <a class="nav-mark" href="#top">Fernanda Bueno</a>
-    <label for="nav-toggle" class="nav-burger" aria-label="Open menu">
-      <span></span><span></span><span></span>
+    <label for="nav-toggle" class="nav-burger">
+      <span></span><span></span><span></span><span class="sr-only">Open menu</span>
     </label>
     <nav class="nav-menu" aria-label="Section navigation">
       <ul>
